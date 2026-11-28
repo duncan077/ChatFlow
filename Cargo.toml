@@ -1,0 +1,15 @@
+[workspace]
+members = ["protocol", "server", "windows"]
+default-members = ["server"]
+exclude = ["vendor/webrtc-ice"]
+resolver = "3"
+
+[workspace.package]
+license = "Apache-2.0"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.93"
+
+[patch.crates-io]
+# Periodic STUN consent for active native screen senders (see vendor/webrtc-ice/README.md).
+webrtc-ice = { path = "vendor/webrtc-ice" }

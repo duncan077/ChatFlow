@@ -1,0 +1,1103 @@
+[
+  {
+    "phase": "idle",
+    "round": 1,
+    "seconds": 15.048037700005807,
+    "groups": {
+      "A": {
+        "cpu": 0.8306730916812612,
+        "privateMiB": 411.150390625,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 639.4921875
+      },
+      "B": {
+        "cpu": 1.4536779104422073,
+        "privateMiB": 427.1328125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 634.06640625
+      },
+      "server": {
+        "cpu": 0.2076682729203153,
+        "privateMiB": 60.8828125,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 167.154296875
+      },
+      "MariaDB": {
+        "cpu": 0.0,
+        "rssMiB": 116.015625
+      },
+      "Janus": {
+        "cpu": 0.3885964103627267,
+        "rssMiB": 42.73046875
+      }
+    }
+  },
+  {
+    "phase": "idle",
+    "round": 2,
+    "seconds": 15.062974800006486,
+    "groups": {
+      "A": {
+        "cpu": 0.8298493601671973,
+        "privateMiB": 409.0546875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 649.068359375
+      },
+      "B": {
+        "cpu": 0.7261181901462976,
+        "privateMiB": 424.998046875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 642.470703125
+      },
+      "server": {
+        "cpu": 0.5186558501044983,
+        "privateMiB": 60.0859375,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 167.298828125
+      },
+      "MariaDB": {
+        "cpu": 0.0648681391278027,
+        "rssMiB": 116.015625
+      },
+      "Janus": {
+        "cpu": 0.39078868346814516,
+        "rssMiB": 42.716796875
+      }
+    }
+  },
+  {
+    "phase": "idle",
+    "round": 3,
+    "seconds": 15.041151199955493,
+    "groups": {
+      "A": {
+        "cpu": 1.973751849531826,
+        "privateMiB": 406.4140625,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 645.4921875
+      },
+      "B": {
+        "cpu": 0.9349350866203386,
+        "privateMiB": 422.41796875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 642.4609375
+      },
+      "server": {
+        "cpu": 0.5194083814557438,
+        "privateMiB": 59.595703125,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 168.705078125
+      },
+      "MariaDB": {
+        "cpu": 0.0,
+        "rssMiB": 116.015625
+      },
+      "Janus": {
+        "cpu": 0.38867997052437014,
+        "rssMiB": 42.689453125
+      }
+    }
+  },
+  {
+    "phase": "chat",
+    "round": 1,
+    "seconds": 15.043307999963872,
+    "groups": {
+      "A": {
+        "cpu": 25.75896205814111,
+        "privateMiB": 459.8125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 700.91796875
+      },
+      "B": {
+        "cpu": 28.97883231540875,
+        "privateMiB": 468.341796875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 704.15234375
+      },
+      "server": {
+        "cpu": 7.374541556967817,
+        "privateMiB": 65.771484375,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 177.29296875
+      },
+      "MariaDB": {
+        "cpu": 0.2604911406774655,
+        "rssMiB": 116.01953125
+      },
+      "Janus": {
+        "cpu": 0.3925924042446439,
+        "rssMiB": 42.67578125
+      }
+    },
+    "messages": 30
+  },
+  {
+    "phase": "chat",
+    "round": 2,
+    "seconds": 15.039252699934877,
+    "groups": {
+      "A": {
+        "cpu": 23.688012104586992,
+        "privateMiB": 487.0078125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 724.599609375
+      },
+      "B": {
+        "cpu": 24.934749583775783,
+        "privateMiB": 489.521484375,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 726.283203125
+      },
+      "server": {
+        "cpu": 5.090844706687555,
+        "privateMiB": 66.9453125,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 179.734375
+      },
+      "MariaDB": {
+        "cpu": 0.19534262422364612,
+        "rssMiB": 116.025390625
+      },
+      "Janus": {
+        "cpu": 0.38897365993529315,
+        "rssMiB": 42.67578125
+      }
+    },
+    "messages": 30
+  },
+  {
+    "phase": "chat",
+    "round": 3,
+    "seconds": 15.029918999993242,
+    "groups": {
+      "A": {
+        "cpu": 12.579076440803506,
+        "privateMiB": 485.96875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 726.33984375
+      },
+      "B": {
+        "cpu": 15.17805917650671,
+        "privateMiB": 488.126953125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 728.017578125
+      },
+      "server": {
+        "cpu": 0.41583723771251263,
+        "privateMiB": 64.673828125,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 177.990234375
+      },
+      "MariaDB": {
+        "cpu": 0.322053335806946,
+        "rssMiB": 116.08203125
+      },
+      "Janus": {
+        "cpu": 0.3919890734852273,
+        "rssMiB": 42.67578125
+      }
+    },
+    "messages": 30
+  },
+  {
+    "phase": "voice",
+    "round": 1,
+    "seconds": 15.036574300029315,
+    "groups": {
+      "A": {
+        "cpu": 5.2995781093466645,
+        "privateMiB": 652.638671875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 910.923828125
+      },
+      "B": {
+        "cpu": 9.352196663552936,
+        "privateMiB": 662.337890625,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 912.802734375
+      },
+      "server": {
+        "cpu": 1.1430462588786923,
+        "privateMiB": 75.630859375,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 193.25
+      },
+      "MariaDB": {
+        "cpu": 0.0650537356217814,
+        "rssMiB": 116.33203125
+      },
+      "Janus": {
+        "cpu": 1.684301628617622,
+        "rssMiB": 44.734375
+      }
+    },
+    "beforeRTC": [
+      [
+        {
+          "id": "IT01A397561953",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 209,
+          "bytes": 8943
+        }
+      ],
+      [
+        {
+          "id": "IT01A3579055560",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 213,
+          "bytes": 9983
+        }
+      ]
+    ],
+    "afterRTC": [
+      [
+        {
+          "id": "IT01A397561953",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 993,
+          "bytes": 44200
+        }
+      ],
+      [
+        {
+          "id": "IT01A3579055560",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 997,
+          "bytes": 32713
+        }
+      ]
+    ]
+  },
+  {
+    "phase": "voice",
+    "round": 2,
+    "seconds": 15.04070110002067,
+    "groups": {
+      "A": {
+        "cpu": 5.817547959907252,
+        "privateMiB": 650.001953125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 909.263671875
+      },
+      "B": {
+        "cpu": 6.648626239894002,
+        "privateMiB": 658.69140625,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 911.8671875
+      },
+      "server": {
+        "cpu": 0.6233087099900627,
+        "privateMiB": 73.49609375,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 194.060546875
+      },
+      "MariaDB": {
+        "cpu": 0.0,
+        "rssMiB": 116.33203125
+      },
+      "Janus": {
+        "cpu": 1.7645027223448613,
+        "rssMiB": 44.751953125
+      }
+    },
+    "beforeRTC": [
+      [
+        {
+          "id": "IT01A397561953",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 993,
+          "bytes": 44200
+        }
+      ],
+      [
+        {
+          "id": "IT01A3579055560",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 997,
+          "bytes": 32713
+        }
+      ]
+    ],
+    "afterRTC": [
+      [
+        {
+          "id": "IT01A397561953",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1776,
+          "bytes": 80994
+        }
+      ],
+      [
+        {
+          "id": "IT01A3579055560",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1780,
+          "bytes": 43198
+        }
+      ]
+    ]
+  },
+  {
+    "phase": "voice",
+    "round": 3,
+    "seconds": 15.032757300068624,
+    "groups": {
+      "A": {
+        "cpu": 5.924561823371779,
+        "privateMiB": 628.66796875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 909.591796875
+      },
+      "B": {
+        "cpu": 5.093044374477495,
+        "privateMiB": 640.0703125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 913.93359375
+      },
+      "server": {
+        "cpu": 0.7275777677824993,
+        "privateMiB": 73.94140625,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 195.447265625
+      },
+      "MariaDB": {
+        "cpu": 0.0,
+        "rssMiB": 116.33203125
+      },
+      "Janus": {
+        "cpu": 1.6861917729823324,
+        "rssMiB": 44.76953125
+      }
+    },
+    "beforeRTC": [
+      [
+        {
+          "id": "IT01A397561953",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1776,
+          "bytes": 80994
+        }
+      ],
+      [
+        {
+          "id": "IT01A3579055560",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1780,
+          "bytes": 43198
+        }
+      ]
+    ],
+    "afterRTC": [
+      [
+        {
+          "id": "IT01A397561953",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2558,
+          "bytes": 118072
+        }
+      ],
+      [
+        {
+          "id": "IT01A3579055560",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2562,
+          "bytes": 51404
+        }
+      ]
+    ]
+  },
+  {
+    "phase": "video",
+    "round": 1,
+    "seconds": 15.044334099977277,
+    "groups": {
+      "A": {
+        "cpu": 14.02105926378746,
+        "privateMiB": 692.7578125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 956.04296875
+      },
+      "B": {
+        "cpu": 18.798605383300227,
+        "privateMiB": 692.509765625,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 956.529296875
+      },
+      "server": {
+        "cpu": 1.3501760772536073,
+        "privateMiB": 66.7734375,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 184.119140625
+      },
+      "MariaDB": {
+        "cpu": 0.06505923555531684,
+        "rssMiB": 121.34375
+      },
+      "Janus": {
+        "cpu": 2.8103433025170865,
+        "rssMiB": 45.048828125
+      }
+    },
+    "beforeRTC": [
+      [
+        {
+          "id": "IT01A1131677211",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1015,
+          "bytes": 39398
+        },
+        {
+          "id": "IT01A595559062",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 760,
+          "bytes": 27631
+        },
+        {
+          "id": "IT01V3231196597",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 461,
+          "frames": 360,
+          "bytes": 259485,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ],
+      [
+        {
+          "id": "IT01A39170800",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1017,
+          "bytes": 51398
+        },
+        {
+          "id": "IT01A457127322",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 787,
+          "bytes": 40422
+        },
+        {
+          "id": "IT01V1923443653",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 528,
+          "frames": 375,
+          "bytes": 266713,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ]
+    ],
+    "afterRTC": [
+      [
+        {
+          "id": "IT01A1131677211",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1798,
+          "bytes": 66300
+        },
+        {
+          "id": "IT01A595559062",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1543,
+          "bytes": 54533
+        },
+        {
+          "id": "IT01V3231196597",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 903,
+          "frames": 735,
+          "bytes": 519737,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ],
+      [
+        {
+          "id": "IT01A39170800",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1801,
+          "bytes": 94053
+        },
+        {
+          "id": "IT01A457127322",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1571,
+          "bytes": 83077
+        },
+        {
+          "id": "IT01V1923443653",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 976,
+          "frames": 750,
+          "bytes": 534298,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ]
+    ]
+  },
+  {
+    "phase": "video",
+    "round": 2,
+    "seconds": 15.04212280001957,
+    "groups": {
+      "A": {
+        "cpu": 16.308369720241938,
+        "privateMiB": 682.490234375,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 952.505859375
+      },
+      "B": {
+        "cpu": 13.607620594596774,
+        "privateMiB": 676.84375,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 959.9140625
+      },
+      "server": {
+        "cpu": 1.6619994619354839,
+        "privateMiB": 64.80078125,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 183.71875
+      },
+      "MariaDB": {
+        "cpu": 0.0,
+        "rssMiB": 121.34375
+      },
+      "Janus": {
+        "cpu": 2.7970160080330007,
+        "rssMiB": 45.091796875
+      }
+    },
+    "beforeRTC": [
+      [
+        {
+          "id": "IT01A1131677211",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1798,
+          "bytes": 66300
+        },
+        {
+          "id": "IT01A595559062",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1543,
+          "bytes": 54533
+        },
+        {
+          "id": "IT01V3231196597",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 903,
+          "frames": 735,
+          "bytes": 519737,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ],
+      [
+        {
+          "id": "IT01A39170800",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1801,
+          "bytes": 94053
+        },
+        {
+          "id": "IT01A457127322",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 1571,
+          "bytes": 83077
+        },
+        {
+          "id": "IT01V1923443653",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 976,
+          "frames": 750,
+          "bytes": 534298,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ]
+    ],
+    "afterRTC": [
+      [
+        {
+          "id": "IT01A1131677211",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2583,
+          "bytes": 94244
+        },
+        {
+          "id": "IT01A595559062",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2328,
+          "bytes": 82477
+        },
+        {
+          "id": "IT01V3231196597",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 1349,
+          "frames": 1112,
+          "bytes": 785174,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ],
+      [
+        {
+          "id": "IT01A39170800",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2586,
+          "bytes": 135826
+        },
+        {
+          "id": "IT01A457127322",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2356,
+          "bytes": 124850
+        },
+        {
+          "id": "IT01V1923443653",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 1419,
+          "frames": 1127,
+          "bytes": 795259,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ]
+    ]
+  },
+  {
+    "phase": "video",
+    "round": 3,
+    "seconds": 15.050127700087614,
+    "groups": {
+      "A": {
+        "cpu": 14.846219543951063,
+        "privateMiB": 674.9453125,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 947.341796875
+      },
+      "B": {
+        "cpu": 14.223301241407661,
+        "privateMiB": 666.76171875,
+        "processes": [
+          "ChatAppBlazor.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe",
+          "msedgewebview2.exe"
+        ],
+        "rssMiB": 949.037109375
+      },
+      "server": {
+        "cpu": 0.5190985854528344,
+        "privateMiB": 64.4140625,
+        "processes": [
+          "ChatServer.exe",
+          "conhost.exe"
+        ],
+        "rssMiB": 183.48046875
+      },
+      "MariaDB": {
+        "cpu": 0.0,
+        "rssMiB": 121.341796875
+      },
+      "Janus": {
+        "cpu": 2.781456379621679,
+        "rssMiB": 45.12890625
+      }
+    },
+    "beforeRTC": [
+      [
+        {
+          "id": "IT01A1131677211",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2583,
+          "bytes": 94244
+        },
+        {
+          "id": "IT01A595559062",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2328,
+          "bytes": 82477
+        },
+        {
+          "id": "IT01V3231196597",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 1349,
+          "frames": 1112,
+          "bytes": 785174,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ],
+      [
+        {
+          "id": "IT01A39170800",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2586,
+          "bytes": 135826
+        },
+        {
+          "id": "IT01A457127322",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 2356,
+          "bytes": 124850
+        },
+        {
+          "id": "IT01V1923443653",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 1419,
+          "frames": 1127,
+          "bytes": 795259,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ]
+    ],
+    "afterRTC": [
+      [
+        {
+          "id": "IT01A1131677211",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 3369,
+          "bytes": 119396
+        },
+        {
+          "id": "IT01A595559062",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 3114,
+          "bytes": 107629
+        },
+        {
+          "id": "IT01V3231196597",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 1799,
+          "frames": 1489,
+          "bytes": 1054122,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ],
+      [
+        {
+          "id": "IT01A39170800",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 3372,
+          "bytes": 177351
+        },
+        {
+          "id": "IT01A457127322",
+          "kind": "audio",
+          "codec": "audio/opus",
+          "packets": 3142,
+          "bytes": 166375
+        },
+        {
+          "id": "IT01V1923443653",
+          "kind": "video",
+          "codec": "video/H264",
+          "packets": 1865,
+          "frames": 1504,
+          "bytes": 1061687,
+          "w": 640,
+          "h": 360,
+          "fps": 24
+        }
+      ]
+    ]
+  }
+]

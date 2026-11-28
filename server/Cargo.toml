@@ -1,0 +1,29 @@
+[package]
+name = "privatechat-server"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+privatechat-protocol = { path = "../protocol", features = ["database"] }
+anyhow = "1"
+axum = { version = "0.8", features = ["ws"] }
+bcrypt = "0.17"
+reqwest = { version="0.12", default-features=false, features=["rustls-tls-native-roots"] }
+dom_query = "0.28"
+bytes = "1"
+base64 = "0.22"
+png = "0.18"
+mediasoup = "0.33.2"
+serde_json = "1"
+rmp-serde = "1"
+serde = { version = "1", features = ["derive"] }
+sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio", "tls-rustls-ring", "mysql", "macros", "migrate"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time", "net", "signal"] }
+tokio-util = "0.7"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+futures-util = "0.3"
+tokio-tungstenite = "0.29"

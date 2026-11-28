@@ -1,0 +1,19 @@
+{
+  "name": "privatechat-windows-media",
+  "version": "0.1.0",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "node build-ui.mjs"
+  },
+  "dependencies": {
+    "@msgpack/msgpack": "^3.1.3",
+    "@sapphi-red/web-noise-suppressor": "0.4.1",
+    "markdown-it": "15.0.3",
+    "mediasoup-client": "^3.19.0",
+    "sdp-transform": "3.0.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}

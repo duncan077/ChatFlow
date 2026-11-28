@@ -1,0 +1,47 @@
+# Rust / Cargo
+/target/
+/rust/target/
+/.cargo-cache/
+
+# Windows Tauri / Node UI
+/windows/dist/
+/windows/gen/
+/windows/node_modules/
+node_modules/
+
+# HarmonyOS
+/harmony/entry/src/main/resources/rawfile/
+/harmony/.hvigor/
+/harmony/local.properties
+/harmony/**/build/
+/harmony/**/oh_modules/
+
+# Python test caches & logs
+__pycache__/
+*.pyc
+*.log
+
+# Local secrets & deploy settings
+.env
+.env.*
+!.env.example
+/tools/publish-release.settings.json
+appsettings.json
+appsettings.Development.json
+privatechat.db
+privatechat.db-wal
+privatechat.db-shm
+*.ppk
+*.pfx
+
+# Scratch / legacy local artifacts when switching from legacy branch
+/nul
+/_tmp_build/
+/_tmp_dtln/
+/artifacts/
+/.vs/
+/ChatAppBlazor/
+/ChatServer/
+/MusicBot/
+[Bb]in/
+[Oo]bj/

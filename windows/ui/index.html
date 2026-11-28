@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content"><meta name="theme-color" content="#0c0e12">
+<title>PrivateChat</title><link rel="stylesheet" href="style.css"><script defer src="calls.js"></script><script defer src="composer.js"></script><script defer src="roles.js"></script><script defer src="assets.js"></script><script defer src="chat-tools.js"></script><script defer src="history.js"></script><script defer src="profiles.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-mic-off" viewBox="0 0 24 24"><path d="M9 9v3a3 3 0 0 0 5.1 2.1M15 10.5V6a3 3 0 0 0-5.7-1.3M5 11a7 7 0 0 0 11.3 5.5M19 11a7 7 0 0 1-.6 2.8M12 18v3M4 4l16 16"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4.5 6h9A1.5 1.5 0 0 1 15 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 3 16.5v-9A1.5 1.5 0 0 1 4.5 6zM15 10.5 21 7v10l-6-3.5"/></symbol>
+    <symbol id="i-camera-off" viewBox="0 0 24 24"><path d="M15 13.5 21 17V7l-6 3.5V7.5A1.5 1.5 0 0 0 13.500 6H10M6 6H4.500A1.5 1.5 0 0 0 3 7.5v9A1.5 1.5 0 0 0 4.500 18h9a1.5 1.5 0 0 0 1.400-1M4 4l16 16"/></symbol>
+    <symbol id="i-screen" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM8 20h8M12 16v4"/></symbol>
+    <symbol id="i-switch" viewBox="0 0 24 24"><path d="M16 3l4 4-4 4M20 7H8a4 4 0 0 0-4 4v1M8 21l-4-4 4-4M4 17h12a4 4 0 0 0 4-4v-1"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.120 4.180 2 2 0 0 1 4.110 2h3a2 2 0 0 1 2 1.720c.13.96.36 1.900.700 2.810a2 2 0 0 1-.45 2.110L8.090 9.910a16 16 0 0 0 6 6l1.270-1.270a2 2 0 0 1 2.110-.45c.91.34 1.850.57 2.810.700A2 2 0 0 1 22 16.920z"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h8M16 6h4M4 12h2M10 12h10M4 18h10M18 18h2"/><circle cx="14" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="18" r="2"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12.220 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.730l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.730.730l-.22.38a2 2 0 0 0 .730 2.730l.15.1a2 2 0 0 1 1 1.720v.51a2 2 0 0 1-1 1.740l-.15.09a2 2 0 0 0-.73 2.730l.22.38a2 2 0 0 0 2.730.730l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.730V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.730l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.730-.73l.22-.39a2 2 0 0 0-.73-2.730l-.15-.08a2 2 0 0 1-1-1.740v-.5a2 2 0 0 1 1-1.740l.15-.09a2 2 0 0 0 .730-2.730l-.22-.38a2 2 0 0 0-2.730-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.730V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.500-3.500"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><path d="m21 11.500-8.600 8.600a5.500 5.500 0 0 1-7.800-7.800l8.600-8.600a3.700 3.700 0 0 1 5.200 5.200l-8.500 8.500a1.800 1.800 0 0 1-2.600-2.600l7.900-7.900"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-pip" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM12 12h6v4h-6z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 5h7v6H4zM13 5h7v6h-7zM4 13h7v6H4zM13 13h7v6h-7z"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 5a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-reply" viewBox="0 0 24 24"><path d="M9 7 4 12l5 5M4 12h10a6 6 0 0 1 6 6v1"/></symbol>
+    <symbol id="i-more" viewBox="0 0 24 24" stroke-width="2.6"><path d="M6 12h.01M12 12h.01M18 12h.01"/></symbol>
+    <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM13.500 6.500l4 4"/></symbol>
+    <symbol id="i-grip" viewBox="0 0 24 24" stroke-width="2.6"><path d="M9 6h.01M15 6h.01M9 12h.01M15 12h.01M9 18h.01M15 18h.01"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10v4"/></symbol>
+    <symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4 4 0 0 0 7 0M9 9.5h.01M15 9.5h.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6z"/></symbol>
+    <symbol id="i-hash" viewBox="0 0 24 24"><path d="M5 9h14M4 15h14M10 4 8 20M16 4l-2 16"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/></symbol>
+  </svg>
+  <aside id="update-banner" hidden aria-label="Actualización disponible">
+    <span id="update-message" role="status"></span>
+    <button id="restart-update" class="primary" type="button">Reiniciar y actualizar</button>
+    <button id="later-update" type="button">Más tarde</button>
+  </aside>
+  <main id="login">
+    <form id="access">
+      <div class="brand"><b aria-hidden="true"></b> PrivateChat</div>
+      <h1>Entrá a tu servidor</h1>
+      <section id="saved-profiles" hidden aria-label="Perfiles guardados"><h2>Tus perfiles</h2><div></div></section>
+      <label>Usuario<input id="username" required maxlength="32" autocomplete="username" autofocus></label>
+      <label>Contraseña<input id="password" required type="password" autocomplete="current-password"></label>
+      <label>Servidor<input id="address" required type="url" value="ws://127.0.0.1:7810/v1/chat" spellcheck="false"></label>
+      <p id="login-status" role="status"></p>
+      <div class="actions"><button class="primary" type="submit">Entrar</button><button type="submit" value="register">Crear cuenta</button></div>
+    </form>
+  </main>
+  <main id="chat" hidden>
+    <aside id="sidebar" aria-label="Navegación">
+      <div class="sidebar-head"><div class="brand"><b aria-hidden="true"></b> PrivateChat</div><button id="sidebar-close" type="button" class="icon-button" aria-label="Cerrar canales" title="Cerrar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <div class="nav-scroll">
+        <button id="friends-nav" class="nav-item"><svg class="icon" aria-hidden="true"><use href="#i-people"/></svg> Amigos</button>
+        <h2>Canales</h2><nav id="rooms" aria-label="Canales de texto"></nav>
+        <h2>Voz</h2><nav id="voice-rooms" aria-label="Salas de voz"></nav>
+        <h2 id="dm-heading" hidden>Mensajes directos</h2><nav id="dm-rooms" aria-label="Mensajes directos"></nav>
+      </div>
+      <footer><button id="profile-nav" title="Abrir mi perfil"><span id="avatar" class="avatar"></span><span class="account-label"><strong id="identity"></strong><small id="connection" role="status"></small></span></button><button id="settings-nav" class="icon-button" aria-label="Ajustes" title="Ajustes"><svg class="icon" aria-hidden="true"><use href="#i-gear"/></svg></button></footer>
+    </aside>
+    <div id="sidebar-backdrop" aria-hidden="true"></div>
+    <section id="conversation">
+      <header><button id="menu" class="icon-button" aria-label="Mostrar canales" aria-expanded="false" aria-controls="sidebar"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button><div class="heading"><h1 id="room-title"></h1><small id="section-label">Canal de texto</small></div>
+        <button id="join-call" class="icon-button" hidden aria-label="Llamar" title="Llamar"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></button>
+        <button id="search-toggle" class="icon-button" aria-label="Buscar y avisos" title="Buscar y avisos" aria-expanded="false" aria-controls="search-panel"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+        <button id="page-close" class="icon-button" hidden aria-label="Cerrar" title="Cerrar (Esc)"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></header>
+      <section id="invitation" aria-live="polite" hidden><span class="ring" aria-hidden="true"><svg class="icon"><use href="#i-phone"/></svg></span><strong id="ring-label"></strong><button id="answer-call" class="primary">Aceptar</button><button id="decline-call" class="danger"></button></section>
+      <section id="call-panel" aria-label="Llamada" hidden>
+        <div class="call-heading"><button id="call-grip" class="icon-button" hidden aria-label="Mover llamada con las flechas" title="Arrastrar o mover con las flechas"><svg class="icon" aria-hidden="true"><use href="#i-grip"/></svg></button>
+          <div class="call-id"><strong id="call-title"></strong><p id="call-status" role="status"></p></div>
+          <div class="actions">
+            <details id="streams-panel" class="popover"><summary class="icon-button" aria-label="Transmisiones" title="Transmisiones"><svg class="icon" aria-hidden="true"><use href="#i-grid"/></svg></summary>
+              <div class="popover-body"><h3>Transmisiones</h3><ul id="stream-list" aria-label="Transmisiones de la llamada"></ul><p id="stream-empty">Todavía no hay transmisiones.</p></div></details>
+            <details id="sound-panel" class="popover"><summary class="icon-button" aria-label="Panel de sonidos" title="Panel de sonidos">♫</summary>
+              <div class="popover-body"><h3>Panel de sonidos</h3><div id="sound-list"></div><button id="sound-more" hidden>Ver más</button>
+                <details id="sound-upload" hidden><summary>Subir un sonido</summary><form id="sound-form">
+                  <label>Nombre<input id="sound-name" required maxlength="40"></label>
+                  <label>Audio · hasta 6 segundos<input id="sound-file" required type="file" accept="audio/*"></label>
+                  <label>Ícono<select id="sound-icon"></select></label>
+                  <label>Usar una imagen propia<input id="sound-image" type="file" accept="image/png,image/jpeg,image/webp"></label>
+                  <button class="primary">Guardar sonido</button>
+                </form></details><p id="sound-feedback" role="status"></p>
+              </div></details>
+            <button type="button" class="icon-button" id="expand-gallery" hidden aria-label="Galería en pantalla completa" title="Galería en pantalla completa"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+            <button id="call-window" class="icon-button" aria-pressed="false" aria-label="Flotar en la app" title="Flotar en la app"><svg class="icon" aria-hidden="true"><use href="#i-pip"/></svg></button>
+          </div></div>
+        <div id="sound-floats" aria-live="polite"></div>
+        <div id="call-stage"><div id="call-media" aria-label="Galería de la llamada"></div></div>
+        <details id="call-people" open><summary>Participantes</summary><div id="participants" aria-label="Participantes"></div></details>
+        <button id="play-media" hidden>Reproducir medios</button>
+        <div id="stream-info" class="stats-overlay" role="group" aria-labelledby="stream-info-title" hidden>
+          <header><div><strong id="stream-info-title"></strong><small id="stream-direction"></small></div>
+            <button type="button" data-action="details" aria-pressed="false" aria-label="Mostrar todos los datos" title="Mostrar todos los datos"><svg class="icon" aria-hidden="true"><use href="#i-more"/></svg></button>
+            <button type="button" data-action="close" aria-label="Cerrar información" title="Cerrar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></header>
+          <dl id="stream-readings"></dl>
+        </div>
+        <div class="call-toolbar">
+          <button id="mic" class="call-button" aria-pressed="false"><svg class="icon on" aria-hidden="true"><use href="#i-mic"/></svg><svg class="icon off" aria-hidden="true"><use href="#i-mic-off"/></svg></button>
+          <button id="camera" class="call-button" aria-pressed="false"><svg class="icon on" aria-hidden="true"><use href="#i-camera"/></svg><svg class="icon off" aria-hidden="true"><use href="#i-camera-off"/></svg></button>
+          <button id="screen" class="call-button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-screen"/></svg></button>
+          <button id="switch-screen" class="call-button" hidden aria-label="Cambiar ventana o pantalla" title="Cambiar ventana o pantalla"><svg class="icon" aria-hidden="true"><use href="#i-switch"/></svg></button>
+          <button id="talk" class="talk" hidden></button>
+          <details id="quality-panel" class="popover" data-side="top"><summary class="call-button" aria-label="Calidad de transmisión" title="Calidad de transmisión"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></summary>
+            <div class="popover-body"><h3>Calidad de transmisión</h3><div class="quality-grid">
+              <label>Resolución <select id="resolution"><option value="480">360p</option><option value="640">480p</option><option value="960" selected>540p</option><option value="1280">720p</option><option value="1920">1080p</option><option value="2560">1440p</option><option value="3840">4K (2160p)</option></select></label>
+              <label>Fotogramas por segundo <select id="fps"><option>15</option><option>24</option><option selected>30</option><option>60</option></select></label>
+              <label>Bitrate por video (máx. kb/s) <select id="bitrate"><option value="0">Automático</option><option>2000</option><option>4000</option><option>6000</option><option>8000</option><option>12000</option><option>16000</option><option>20000</option></select></label>
+              <label>Contenido <select id="content-hint"><option value="detail">Texto</option><option value="motion" selected>Movimiento</option></select></label>
+              <label id="codec-label">Códec de video <select id="video-codec"></select></label></div>
+              <div class="popover-actions"><button type="button" id="open-devices" class="link">Dispositivos…</button><button type="button" id="apply-quality" class="primary">Aplicar</button></div></div></details>
+          <button id="leave-call" class="call-button hangup" aria-label="Desconectar" title="Desconectar"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></button>
+        </div>
+      </section>
+      <section id="settings" class="page" hidden>
+        <div class="settings-layout">
+        <div class="settings-tabs" aria-label="Secciones de ajustes">
+          <button id="profile-tab" data-pane="account-pane" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg> Perfil</button>
+          <button id="audio-tab" data-pane="audio-pane" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg> Voz y dispositivos</button>
+          <button id="channels-tab" data-pane="channels-pane" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-hash"/></svg> Canales</button>
+          <button id="roles-tab" data-pane="roles-pane" aria-pressed="false" hidden><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> Roles y permisos</button>
+          <button id="app-tab" data-pane="app-pane" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-gear"/></svg> Aplicación</button>
+        </div>
+        <div class="settings-body">
+        <div class="pane" id="account-pane"><h2>Perfil</h2>
+          <form id="profile-form">
+            <div class="profile-intro"><label class="avatar-picker" title="Cambiar foto de perfil"><span id="profile-preview" class="avatar large"></span><span class="avatar-edit" aria-hidden="true"><svg class="icon"><use href="#i-pencil"/></svg></span><span class="sr">Subir foto de perfil</span><input type="file" id="profile-file" class="sr" accept="image/png,image/jpeg,image/webp"></label>
+              <div class="profile-id"><strong id="profile-handle"></strong><small id="profile-file-hint">Tocá la foto para cambiarla. PNG, JPEG o WebP.</small></div></div>
+            <label class="field">Nombre visible<input id="profile-name" maxlength="64"></label>
+            <details class="more"><summary>Importar una imagen desde una URL</summary><label class="field">Dirección HTTPS de la imagen<input id="profile-avatar" type="url" maxlength="512" placeholder="https://"><small>Se copia una vez al guardar. Los demás no se conectan a ese sitio.</small></label></details>
+            <div class="form-actions"><button class="primary">Guardar perfil</button><button type="button" id="remove-avatar" hidden>Quitar foto</button></div>
+          </form>
+        </div>
+        <div class="pane" id="audio-pane" hidden><h2>Voz y dispositivos</h2>
+          <div id="device-settings" class="group">
+            <label class="row">Micrófono <select id="audioinput"></select></label>
+            <label class="row">Altavoz <select id="audiooutput"></select></label>
+            <label class="row">Cámara <select id="videoinput"></select></label>
+            <div class="row"><p id="device-status" role="status"></p><button type="button" id="refresh-devices">Detectar dispositivos</button></div>
+          </div>
+          <div class="group audio-options"><h3>Entrada de voz</h3>
+            <div class="row"><span class="row-text"><b>Nivel del micrófono</b><small id="mic-test-hint">Probalo sin entrar a una llamada.</small></span><button type="button" id="mic-test" aria-pressed="false">Probar micrófono</button></div>
+            <label class="row">Volumen del micrófono <input type="range" id="mic-gain" min="0" max="200" value="100"><output for="mic-gain"></output></label>
+            <label class="row" id="share-gain-row">Volumen del audio compartido <input type="range" id="share-gain" min="0" max="200" value="100"><output for="share-gain"></output></label>
+            <div class="level"><meter id="mic-level" min="-90" max="0" value="-90" aria-label="Nivel del micrófono"></meter><input type="range" id="threshold" min="-75" max="-15" value="-50" aria-label="Umbral de activación"></div>
+            <p class="level-caption">Umbral de activación <output id="threshold-label" for="threshold"></output></p>
+            <label class="row"><span class="row-text"><b>Activación por voz</b><small>El micrófono se abre al superar el umbral.</small></span><input type="checkbox" class="switch" id="vad"></label>
+            <label class="row"><span class="row-text"><b>Supresión de ruido</b><small>RNNoise filtra el ruido de fondo.</small></span><input type="checkbox" class="switch" id="noise" checked></label>
+            <label class="row" id="auto-gate-row">Ajustar umbral al ruido de fondo<input id="auto-gate" type="checkbox" class="switch"></label>
+            <label class="row"><span class="row-text"><b>Pulsar para hablar</b><small>El micrófono solo transmite mientras mantenés el atajo.</small></span><input type="checkbox" class="switch" id="ptt"></label>
+            <label class="row" id="ptt-background-row">Usar el atajo en segundo plano<input id="ptt-background" type="checkbox" class="switch"></label>
+            <label class="row" id="ptt-tone-row">Sonido al abrir y cerrar el micrófono<input id="ptt-tone" type="checkbox" class="switch"></label>
+            <div class="row" id="ptt-row"><span class="row-text"><b>Atajo para hablar</b><small id="key-status" role="status"></small></span><button id="ptt-key" type="button" class="keycap"></button></div>
+          </div>
+        </div>
+        <div class="pane" id="channels-pane" hidden>
+          <div class="pane-head"><div><h2>Canales</h2><p class="muted">Creá canales, ajustá su configuración y definí permisos por rol.</p></div><button type="button" id="toggle-create-room" class="primary" aria-expanded="false" hidden>+ Nuevo canal</button></div>
+          <div id="manage-rooms" hidden>
+            <div id="create-room-panel" hidden>
+              <form class="group create-room-card" id="create-room">
+                <h3>Nuevo canal</h3>
+                <div class="segmented" role="group" aria-label="Tipo de canal">
+                  <button type="button" data-channel-kind="text" aria-pressed="true"># Texto</button>
+                  <button type="button" data-channel-kind="voice" aria-pressed="false">🔊 Voz</button>
+                </div>
+                <select id="channel-kind" class="sr" aria-label="Tipo de canal nuevo"><option value="text">Texto</option><option value="voice">Voz</option></select>
+                <label class="field">Nombre del canal<input id="channel-name" maxlength="80" required placeholder="ej. proyectos o sala-equipo"></label>
+                <label class="field">Descripción (opcional)<input id="create-room-description" maxlength="240" placeholder="De qué trata este canal"></label>
+                <div id="create-room-media" hidden>
+                  <label class="row"><span class="row-text"><b>Permitir audio</b><small>Habilita el micrófono en esta sala.</small></span><input type="checkbox" class="switch" id="create-room-audio" checked></label>
+                  <label class="row"><span class="row-text"><b>Permitir cámara y pantalla</b><small>Habilita transmisiones de video.</small></span><input type="checkbox" class="switch" id="create-room-video" checked></label>
+                </div>
+                <label class="row"><span class="row-text"><b>Canal privado por roles</b><small>Si lo activás, solo los roles elegidos (y el propietario) podrán verlo.</small></span><input type="checkbox" class="switch" id="create-room-private"></label>
+                <div id="create-room-roles-wrap" hidden>
+                  <small class="field-caption">Roles con acceso inicial</small>
+                  <div id="create-room-roles" class="role-check-grid"></div>
+                </div>
+                <div class="form-actions"><button type="submit" value="create" class="primary">Crear canal</button><button type="button" id="cancel-create-room">Cancelar</button></div>
+              </form>
+            </div>
+          </div>
+          <div class="group">
+            <h3>Seleccionar canal</h3>
+            <select id="managed-channel" class="sr" aria-label="Canal seleccionado"></select>
+            <div id="channel-picker-list" class="channel-picker"></div>
+          </div>
+          <form class="group" id="edit-room" hidden>
+            <h3>Editar canal seleccionado</h3>
+            <label class="field">Nombre del canal
+              <div class="input-action"><input id="channel-rename" maxlength="80" aria-label="Nombre nuevo del canal" placeholder="Nombre del canal"><button type="submit" value="rename">Renombrar</button></div>
+            </label>
+            <label class="field">Descripción<input id="room-description" maxlength="240" placeholder="Descripción visible en el encabezado"></label>
+            <div id="room-media-options">
+              <label class="row"><span class="row-text"><b>Permitir transmitir audio</b><small>Permite activar el micrófono en la sala.</small></span><input type="checkbox" class="switch" id="room-audio-enabled"></label>
+              <label class="row"><span class="row-text"><b>Permitir cámara y pantalla</b><small>Permite transmitir video o pantalla.</small></span><input type="checkbox" class="switch" id="room-video-enabled"></label>
+            </div>
+            <div class="form-actions"><button type="submit" value="settings" class="primary">Guardar preferencias</button></div>
+            <div class="row danger-row"><span class="row-text"><b>Archivar canal</b><small>Deja de estar disponible para todos los miembros.</small></span><button type="submit" value="archive" class="danger">Archivar</button></div>
+          </form>
+          <div class="group" id="channel-overrides-section" hidden>
+            <div class="card-head"><div><h3>Permisos por rol en este canal</h3><small class="muted">Elegí un rol y sobrescribí permisos específicos para este canal (✕ Denegar · / Heredar · ✓ Permitir).</small></div><button type="button" id="reset-channel-override" class="link" hidden>Restablecer</button></div>
+            <div id="channel-override-roles" class="role-strip"></div>
+            <div id="channel-override-matrix" class="override-list"></div>
+          </div>
+          <div class="group">
+            <div class="card-head"><div><h3>Miembros con acceso</h3><small class="muted">Quiénes pertenecen a este canal.</small></div><button type="button" id="list-members">Actualizar</button></div>
+            <input id="member-filter" type="search" placeholder="Filtrar miembros por nombre o @usuario" aria-label="Filtrar miembros">
+            <ul id="member-list"></ul>
+          </div>
+        </div>
+        <div class="pane" id="roles-pane" hidden>
+          <div class="pane-head">
+            <div><h2>Roles y permisos</h2><p class="muted">Creá roles personalizados, editá permisos globales o por canal y asignalos a usuarios.</p></div>
+            <button type="button" id="new-role-btn" class="primary">+ Nuevo rol</button>
+          </div>
+          <div class="segmented sub-tabs" role="group" aria-label="Vista de roles">
+            <button type="button" id="roles-view-roles" data-roles-view="roles" aria-pressed="true">Roles y permisos</button>
+            <button type="button" id="roles-view-users" data-roles-view="users" aria-pressed="false">Asignar a usuarios</button>
+          </div>
+          <div id="roles-editor-view">
+            <div class="group">
+              <h3>Roles del servidor</h3>
+              <div id="role-list" class="role-strip"></div>
+            </div>
+            <form class="group" id="role-editor-form">
+              <div class="card-head"><h3 id="role-editor-title">Editar rol</h3><button type="button" id="role-delete-btn" class="danger" hidden>Eliminar rol</button></div>
+              <div class="role-meta-grid">
+                <label class="field">Nombre del rol<input id="role-edit-name" maxlength="40" required placeholder="ej. Equipo, Invitado, DJ"></label>
+                <label class="field">Prioridad (jerarquía)<input id="role-edit-priority" type="number" min="0" max="999" value="1"></label>
+                <label class="field">Color<div class="color-picker-row"><input id="role-edit-color" type="color" value="#8ca4ff" aria-label="Color del rol"><div id="role-color-swatches" class="color-swatches"></div></div></label>
+              </div>
+              <div id="role-perm-groups" class="perm-groups"></div>
+              <div class="form-actions"><button type="submit" id="role-save-btn" class="primary">Guardar rol</button></div>
+            </form>
+            <div class="group" id="role-channel-matrix-card" hidden>
+              <div class="card-head"><div><h3>Acceso y permisos por canal</h3><small class="muted">Configurá rápidamente qué canales puede ver, escribir o usar este rol (✕ Denegar · / Heredar · ✓ Permitir).</small></div></div>
+              <div id="role-channel-matrix" class="channel-matrix"></div>
+            </div>
+          </div>
+          <div id="roles-users-view" hidden>
+            <div class="group">
+              <h3>Asignar roles a usuarios</h3>
+              <input id="user-role-search" type="search" placeholder="Buscar usuario por nombre o @usuario" aria-label="Buscar usuario">
+              <div id="user-role-list" class="user-role-list"></div>
+            </div>
+            <details class="group more" id="legacy-rank-details"><summary>Asignación rápida de rango clásico (Miembro / Moderador / Admin)</summary>
+              <form id="roles-form" hidden>
+                <div class="input-action"><input id="role-user" maxlength="32" required aria-label="Usuario" placeholder="Usuario"><select id="role-rank" aria-label="Rol"><option value="0">Miembro</option><option value="1">Moderador</option><option value="2">Administrador</option></select><button type="submit">Asignar</button></div>
+              </form>
+            </details>
+          </div>
+        </div>
+        <div class="pane" id="app-pane" hidden><h2>Aplicación</h2>
+          <div class="group">
+            <label class="row"><span class="row-text"><b>Apariencia</b><small>Elegí tema oscuro, claro o el del sistema.</small></span><select id="theme-mode"><option value="system">Automático (sistema)</option><option value="dark">Oscuro</option><option value="light">Claro</option></select></label>
+            <div class="row"><span class="row-text"><b>Actualizaciones</b><small id="release-info" role="status">Buscá una versión nueva de PrivateChat.</small></span><button id="check-update">Buscar actualización</button></div>
+            <div class="row"><span class="row-text"><b>Diagnóstico de pantalla compartida</b><small id="screen-health-status" role="status">Copiá el registro después de un congelamiento.</small></span><button id="copy-screen-health">Copiar diagnóstico</button></div>
+            <textarea id="screen-health-text" aria-label="Registro de pantalla compartida" readonly hidden></textarea>
+            <div class="row"><span class="row-text"><b>Perfiles</b><small>Volvé al selector y conservá esta sesión.</small></span><button id="switch-profile">Cambiar perfil</button></div>
+            <div class="row"><span class="row-text"><b>Sesión</b><small>Este perfil volverá a pedirte la contraseña.</small></span><button class="danger" id="logout">Cerrar sesión</button></div>
+          </div>
+        </div>
+        </div></div>
+      </section>
+      <section id="friends" class="page" hidden>
+        <div class="page-card"><h2>Agregar amigo</h2><form id="add-friend"><label class="sr" for="friend-name">Nombre de usuario</label><div class="input-action"><input id="friend-name" maxlength="32" required autocomplete="off" placeholder="Nombre de usuario"><button class="primary">Agregar</button></div></form></div>
+        <div class="page-card"><h2>Mis amigos <small id="friend-count"></small></h2><ul id="friend-list"></ul><p class="muted" id="friends-empty">Todavía no agregaste amigos.</p></div>
+        <details class="page-card more"><summary>Contactar por nombre de usuario</summary><form id="dial"><label class="sr" for="dial-user">Contacto</label><div class="input-action"><input id="dial-user" maxlength="32" required placeholder="Nombre de usuario"><button value="chat">Abrir chat privado</button><button value="call">Llamar</button></div></form>
+</details>
+      </section>
+      <section id="voice-page" class="page" hidden><div class="voice-lobby"><div class="voice-symbol" aria-hidden="true"><svg class="icon"><use href="#i-wave"/></svg></div><h2 id="voice-name"></h2><p id="voice-count"></p><button id="enter-voice" class="primary">Entrar a la sala</button></div></section>
+      <section id="text-page">
+      <details id="search-panel"><summary class="sr">Buscar y configurar avisos</summary>
+        <form id="search"><input id="query" maxlength="120" placeholder="Buscar mensajes" required><select id="scope" aria-label="Dónde buscar"><option value="room">Esta conversación</option><option value="all">Todas mis conversaciones</option></select><button>Buscar</button></form>
+        <label class="inline">Avisos <select id="alerts"><option value="all">Todos los mensajes</option><option value="mentions">Solo menciones</option><option value="none">Silenciados</option></select></label>
+        <p id="search-status" role="status"></p><ol id="results"></ol><button id="more-results" hidden>Más resultados</button></details>
+      <div id="scroll"><button id="older" hidden>Cargar anteriores</button><div id="history-top" aria-hidden="true"></div><ol id="messages"></ol><div id="history-bottom" aria-hidden="true"></div><p id="empty"></p></div>
+      <p id="typing" aria-live="polite"></p><div id="compose-context" hidden><span></span><button id="cancel-context" class="link">Cancelar</button></div>
+      <div id="suggestions" role="listbox" aria-label="Sugerencias" hidden></div><div id="composer-tools" hidden><div id="format-tools" role="toolbar" aria-label="Formato de mensaje"></div><button id="preview-toggle" type="button" aria-pressed="false">Vista previa</button><button id="expand-draft" type="button" aria-pressed="false">Ampliar</button></div>
+      <form id="composer"><button type="button" id="open-assets" class="icon-button" title="Emojis y stickers" aria-label="Emojis y stickers"><svg class="icon" aria-hidden="true"><use href="#i-smile"/></svg></button><button id="format-toggle" class="icon-button" type="button" title="Formato de mensaje" aria-label="Formato de mensaje" aria-controls="composer-tools" aria-expanded="false">Aa</button><label class="attach icon-button" title="Adjuntar archivo"><svg class="icon" aria-hidden="true"><use href="#i-clip"/></svg><span class="sr">Adjuntar</span><input id="attachment" multiple type="file" class="sr"></label><label class="sr" for="draft">Mensaje</label><textarea rows="1" maxlength="8000" id="draft" placeholder="Escribí un mensaje"></textarea><div id="draft-preview" class="rich-message" hidden></div><button id="send" class="primary icon-button" aria-label="Enviar" title="Enviar (Enter)"><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></form>
+      </section>
+      <p class="notice" id="notice" role="status"></p>
+    </section>
+    <div id="voice-actions" class="menu" role="dialog" aria-label="Acciones de participante" hidden></div>
+    <dialog id="asset-dialog" aria-labelledby="assets-title">
+      <header><h2 id="assets-title">Emojis y stickers</h2><button type="button" id="assets-close" class="icon-button" aria-label="Cerrar" title="Cerrar"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></header>
+      <input id="asset-filter" type="search" aria-label="Buscar por nombre" placeholder="Buscar por nombre">
+      <div id="asset-items"></div><p role="status" id="asset-feedback"></p>
+      <details id="asset-manage"><summary>Agregar al servidor</summary><form id="asset-form">
+        <label>Tipo<select id="asset-kind"><option value="emoji">Emoji</option><option value="sticker">Sticker</option></select></label>
+        <label>Nombre<input id="asset-name" required minlength="2" maxlength="24" pattern="[a-z0-9_]{2,24}" placeholder="hola"></label>
+        <label>Imagen<input type="file" id="asset-file" required accept="image/png,image/gif,image/jpeg,image/webp"></label>
+        <button>Guardar</button></form></details>
+    </dialog>
+    <dialog id="share-dialog" aria-labelledby="share-title">
+      <form method="dialog">
+        <h2 id="share-title">Compartir pantalla</h2>
+        <label id="capture-label">Qué querés compartir<select id="capture-mode"><option value="monitor">Un monitor</option><option value="window">Una ventana</option></select></label>
+        <label id="monitor-field" hidden>Monitor<select id="share-monitor"></select></label>
+        <fieldset id="window-field" hidden><legend>Ventana</legend><div id="capture-window"></div></fieldset>
+        <label class="row"><span class="row-text"><b>Compartir audio</b><small id="share-audio-description">Incluye el sonido del equipo.</small></span><input type="checkbox" class="switch" id="share-audio"></label>
+        <label id="share-audio-scope" hidden>Fuente de audio<select id="share-audio-source"><option value="app">Sólo esta aplicación</option><option value="system">Todo el equipo</option></select></label>
+        <p id="share-status" role="status"></p>
+        <div class="actions"><button value="cancel">Cancelar</button><button value="share" id="share-ok" class="primary">Compartir</button></div>
+      </form>
+    </dialog>
+  </main>
+</body>
+</html>

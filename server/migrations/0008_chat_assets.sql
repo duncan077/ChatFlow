@@ -1,0 +1,11 @@
+CREATE TABLE pc_chat_assets (
+    id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    kind VARCHAR(8) NOT NULL,
+    name VARCHAR(24) NOT NULL,
+    owner INT UNSIGNED NOT NULL,
+    mime VARCHAR(16) NOT NULL,
+    content MEDIUMBLOB NOT NULL,
+    UNIQUE (kind,name),
+    FOREIGN KEY (owner) REFERENCES pc_accounts(id)
+) ENGINE=InnoDB;
+ALTER TABLE pc_reactions MODIFY emoji VARCHAR(32) CHARACTER SET utf8mb4 COLLATE utf8mb4_bin NOT NULL;

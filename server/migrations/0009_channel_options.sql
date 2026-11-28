@@ -1,0 +1,3 @@
+ALTER TABLE pc_rooms ADD description VARCHAR(240) NOT NULL DEFAULT '',
+    ADD audio_enabled BOOLEAN NOT NULL DEFAULT TRUE,
+    ADD video_enabled BOOLEAN NOT NULL DEFAULT TRUE;

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "PrivateChat",
+  "version": "0.1.10",
+  "identifier": "chat.privatechat.desktop",
+  "build": { "frontendDist": "dist" },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [{ "title": "PrivateChat", "width": 990, "height": 690, "minWidth": 650, "minHeight": 450, "dragDropEnabled": false, "additionalBrowserArgs": "--enable-features=msWebView2TextureStream" }],
+    "security": { "csp": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob: https:; media-src 'self' blob:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'" }
+  },
+  "plugins": { "updater": { "pubkey": "", "endpoints": [], "requireSignedVersion": true } },
+  "bundle": { "active": true, "icon": ["icons/icon.ico"] }
+}

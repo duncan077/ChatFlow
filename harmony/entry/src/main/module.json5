@@ -1,0 +1,5 @@
+{
+ "module":{"name":"entry","type":"entry","mainElement":"MainAbility","deviceTypes":["phone","tablet"],"deliveryWithInstall":true,"installationFree":false,"pages":"$profile:main_pages",
+ "abilities":[{"name":"MainAbility","srcEntry":"./ets/MainAbility.ets","exported":true,"startWindowIcon":"$media:appicon","startWindowBackground":"$color:background","skills":[{"entities":["entity.system.home"],"actions":["ohos.want.action.home"]}]}],
+ "requestPermissions":[{"name":"ohos.permission.INTERNET"},{"name":"ohos.permission.CAMERA","reason":"$string:camera_reason","usedScene":{"abilities":["MainAbility"],"when":"inuse"}},{"name":"ohos.permission.MICROPHONE","reason":"$string:mic_reason","usedScene":{"abilities":["MainAbility"],"when":"inuse"}}]}
+}

@@ -1,0 +1,2 @@
+ALTER TABLE pc_rooms ADD archived BOOLEAN NOT NULL DEFAULT FALSE;
+ALTER TABLE pc_accounts ADD display_name VARCHAR(64) NULL, ADD avatar_url VARCHAR(512) NULL;
